@@ -3,6 +3,13 @@ profile = "black"
 multi_line_output = 3
 line_length = 88
 
+[project]
+name = "aaaaaa"
+version = "0.1.0"
+dependencies = [
+    "flask"
+]
+
 [tool.vercel]
 entrypoint = "run:app"
 
